@@ -21,3 +21,6 @@ updates:
         update-types: [patch]
       npm-minor:
         update-types: [minor]
+    ignore:
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
